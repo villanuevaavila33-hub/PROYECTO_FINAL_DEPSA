@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071D49">
+<meta name="description" content="Despensa Peruana S.A. Arma tu pedido con el stock registrado en el prototipo y confírmalo por WhatsApp.">
+<title>Mi cuenta | DEPSA</title>
+<link rel="icon" href="portal/logo.png">
+<link rel="stylesheet" href="DEPSA_ESCRITORIO_validado/vendor/poppins/poppins.css">
+<link rel="stylesheet" href="DEPSA_ESCRITORIO_validado/vendor/icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="portal/site.css">
+<script defer src="portal/layout.js"></script>
+<script defer src="portal/seed.js"></script><script defer src="portal/core.js"></script><script defer src="portal/config.js"></script><script defer src="DEPSA_ESCRITORIO_validado/analytics.js"></script>
+<script defer src="portal/account.js"></script>
+<script defer src="portal/animaciones.js"></script>
+</head><body><main id="main" class="wrap page"><h1>Mi cuenta</h1><p class="lead">Gestiona tu perfil y tus pedidos.</p><p class="privacy-note">Consulta las condiciones de privacidad antes de registrarte. Este portal almacena la información únicamente en tu navegador.</p><div id="accountMsg" class="box" role="status" tabindex="-1" hidden></div><div id="guest" class="account-grid"><section class="box"><h2>Crear cuenta</h2><form id="register"><label>Nombres<input name="nombres" required maxlength="80"></label><label>Apellidos<input name="apellidos" required maxlength="80"></label><label>DNI<input name="documento" inputmode="numeric" pattern="[0-9]{8}" required></label><label>Teléfono<input name="telefono" inputmode="numeric" pattern="[0-9]{9}" required></label><label>Dirección de entrega<input name="direccion" required maxlength="160"></label><label>Correo electrónico<input name="email" type="email" required></label><label>Contraseña<input name="password" type="password" minlength="8" required autocomplete="new-password"></label><button class="btn">Registrarme</button></form></section><section class="box"><img class="account-photo" src="portal/fotos/compra.webp" alt="Compra en línea, imagen ilustrativa"><h2>Iniciar sesión</h2><form id="login"><label>Correo<input name="email" type="email" required autocomplete="username"></label><label>Contraseña<input name="password" type="password" required autocomplete="current-password"></label><button class="btn">Ingresar</button></form><p>Si no recuerdas tu contraseña, consulta al responsable del prototipo. No existe recuperación por correo.</p></section></div><section id="profile" class="box" hidden><h2 id="hello"></h2><p id="email"></p><form id="editProfile"><label>Dirección<input id="address" name="direccion" required></label><label>Teléfono<input id="phone" name="telefono" required></label><button class="btn">Guardar datos</button></form><p><a class="btn" href="pedido.html">Mis pedidos</a> <a class="btn ghost" href="tienda.html">Comprar</a> <button class="btn ghost" id="logout">Cerrar sesión</button></p></section></main></body></html>

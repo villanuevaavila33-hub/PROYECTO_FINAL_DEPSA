@@ -1,0 +1,1 @@
+const btn=document.querySelector('#consent');function show(){btn.textContent=localStorage.getItem('depsa-ga-consent')==='yes'?'Desactivar medición externa':'Activar medición externa opcional'}btn.onclick=()=>{localStorage.setItem('depsa-ga-consent',localStorage.getItem('depsa-ga-consent')==='yes'?'no':'yes');location.reload()};show();

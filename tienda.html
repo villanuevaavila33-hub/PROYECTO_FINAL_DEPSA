@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071D49">
+<meta name="description" content="Despensa Peruana S.A. Arma tu pedido con el stock registrado en el prototipo y confírmalo por WhatsApp.">
+<title>Tienda | DEPSA</title>
+<link rel="icon" href="portal/logo.png">
+<link rel="stylesheet" href="DEPSA_ESCRITORIO_validado/vendor/poppins/poppins.css">
+<link rel="stylesheet" href="DEPSA_ESCRITORIO_validado/vendor/icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="portal/site.css">
+<script defer src="portal/layout.js"></script>
+<script defer src="portal/seed.js"></script><script defer src="portal/core.js"></script><script defer src="portal/config.js"></script><script defer src="DEPSA_ESCRITORIO_validado/analytics.js"></script>
+<script defer src="portal/site.js"></script>
+<link rel="stylesheet" href="portal/retail.css"><script defer src="portal/animaciones.js"></script>
+</head>
+<body>
+<main>
+<section class="wrap retail-top"><div class="retail-search"><label class="search"><i class="bi bi-search"></i><input id="q" type="search" placeholder="Buscar productos, marcas o categorías" aria-label="Buscar productos"></label><a class="btn" href="cuenta.html"><i class="bi bi-person"></i> Mi cuenta</a><a class="btn ghost" href="#pedido"><i class="bi bi-cart3"></i> Mi carrito</a></div></section>
+<section class="wrap shop retail-shop" id="catalogo"><aside class="category-side"><h2><i class="bi bi-list"></i> Categorías</h2><div class="chips" id="chips" role="group" aria-label="Categorías"></div><div class="retail-filters"><h3>Filtrar productos</h3><label>Precio máximo (S/)<input id="maxPrice" type="number" min="0" step="0.01"></label><label><input type="checkbox" id="available"> Solo disponibles</label></div></aside><div class="retail-main"><section class="retail-banner"><div><span>DESPENSA PERUANA S.A.</span><h1>Todo para tu hogar y tu negocio</h1><p>Abarrotes, bebidas, lácteos y mucho más.</p><a class="btn" href="#grid">Comprar ahora <i class="bi bi-arrow-right"></i></a></div></section><div class="retail-benefits"><span><i class="bi bi-truck"></i> Entrega coordinada</span><span><i class="bi bi-basket"></i> Variedad de productos</span><span><i class="bi bi-whatsapp"></i> Atención directa</span></div><div class="catalog-title"><h2>Productos destacados</h2><span id="resultCount"></span></div><div class="grid" id="grid"></div><p class="photo-disclaimer">Imágenes ilustrativas y precios referenciales. Los empaques generados pueden diferir de la marca y presentación indicada.</p></div>
+<aside class="ticket" id="pedido" aria-live="polite">
+    <h2>Tu pedido</h2>
+    <p>El stock se descuenta cuando el personal confirma tu solicitud. Pago y entrega se coordinan por WhatsApp.</p>
+    <ul id="lines"></ul>
+    <div class="sum"><span>Total</span><b id="tot">S/ 0.00</b></div>
+    <button class="btn" id="go" disabled>Finalizar pedido</button>
+  </aside>
+</section>
+
+<section class="wrap how" id="como">
+  <h2>Cómo comprar</h2>
+  <ol>
+    <li><h3>Elige tus productos</h3><p>Agrega al pedido solo lo que hay disponible. Ajusta cantidades en el panel.</p></li>
+    <li><h3>Inicia sesión</h3><p>Crea una cuenta y verifica tus datos de entrega.</p></li>
+    <li><h3>Envía por WhatsApp</h3><p>Te llevamos al chat con tu pedido ya escrito. Coordinamos pago y entrega ahí.</p></li>
+  </ol>
+</section>
+</main>
+
+<dialog id="dlg" aria-labelledby="dt">
+  <form id="f" novalidate>
+    <h2 id="dt">Revisa tu pedido y datos de entrega</h2><p id="checkoutSummary" role="status"></p>
+    <p class="privacy-note">La información se guarda en este navegador; solo se comparte por WhatsApp si envías el mensaje. Consulta las condiciones en Ayuda y privacidad.</p><label>DNI<input name="doc" inputmode="numeric" maxlength="8" autocomplete="off" required></label>
+    <div class="two">
+      <label>Nombres<input name="nom" autocomplete="given-name" required></label>
+      <label>Apellidos<input name="ape" autocomplete="family-name" required></label>
+    </div>
+    <div class="two">
+      <label>Teléfono<input name="tel" inputmode="numeric" maxlength="9" autocomplete="tel-national" required></label>
+      <label>Dirección<input name="dir" autocomplete="street-address" required></label>
+    </div>
+    <div id="err" class="err" role="alert" hidden></div>
+    <div class="acts"><button type="button" class="btn ghost" id="cancel">Volver al pedido</button><button class="btn" type="submit">Enviar solicitud</button></div>
+  </form>
+  <div class="done" id="done" hidden>
+    <h2 id="dn"></h2><p id="dm"></p>
+    <a class="btn" id="wa" target="_blank" rel="noopener"><i class="bi bi-whatsapp" aria-hidden="true"></i> Enviar pedido por WhatsApp</a>
+    <a class="btn ghost" id="lookup" href="pedido.html">Consultar mi pedido</a><button class="btn ghost" id="close">Cerrar</button>
+  </div>
+</dialog>
+<dialog id="productDialog"><div id="productDetail"></div><form method="dialog"><button class="btn">Cerrar</button></form></dialog></body>
+</html>
